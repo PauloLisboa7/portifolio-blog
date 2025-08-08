@@ -1,0 +1,165 @@
+{% extends 'blog/base_new.html' %}
+
+{% block title %}Sobre Mim - Paulo Lisboa{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card-modern">
+        <!-- Terminal Header -->
+        <div class="terminal-header">
+            <div class="terminal-button red"></div>
+            <div class="terminal-button yellow"></div>
+            <div class="terminal-button green"></div>
+            <span style="margin-left: 1rem; color: var(--text-secondary); font-size: 0.9rem;">
+                paulo@devblog:~$ cat about_me.txt
+            </span>
+        </div>
+        
+        <div class="terminal-content">
+            <div class="text-center mb-4">
+                <img src="https://avatars.githubusercontent.com/u/406406?v=4" alt="Paulo Lisboa" class="profile-img-modern">
+            </div>
+            
+            <h2>Paulo Vitor Lisboa de Melo</h2>
+            <p class="text-center" style="color: var(--accent-green);">
+                <i class="fas fa-laptop-code"></i> Full Stack Developer | Systems Development Student
+            </p>
+            
+            <div class="code-block">
+                <span style="color: var(--accent-purple);">const</span> 
+                <span style="color: var(--accent-blue);">developer</span> = {
+                    <br>
+                    &nbsp;&nbsp;<span style="color: var(--accent-green);">name:</span> 
+                    <span style="color: var(--accent-red);">"Paulo Vitor Lisboa de Melo"</span>,
+                    <br>
+                    &nbsp;&nbsp;<span style="color: var(--accent-green);">role:</span> 
+                    <span style="color: var(--accent-red);">"Full Stack Developer"</span>,
+                    <br>
+                    &nbsp;&nbsp;<span style="color: var(--accent-green);">education:</span> 
+                    <span style="color: var(--accent-red);">"Technical in Systems Development"</span>,
+                    <br>
+                    &nbsp;&nbsp;<span style="color: var(--accent-green);">passion:</span> 
+                    <span style="color: var(--accent-red);">"Creating efficient and innovative solutions"</span>
+                    <br>
+                };
+            </div>
+
+            <h3><i class="fas fa-tools"></i> Tech Stack</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <ul>
+                        <li><i class="fab fa-java" style="color: var(--accent-red);"></i> Java</li>
+                        <li><i class="fab fa-python" style="color: var(--accent-green);"></i> Python</li>
+                        <li><i class="fab fa-js" style="color: var(--accent-yellow);"></i> JavaScript</li>
+                        <li><i class="fab fa-node-js" style="color: var(--accent-green);"></i> Node.js</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <ul>
+                        <li><i class="fab fa-react" style="color: var(--accent-blue);"></i> React</li>
+                        <li><i class="fab fa-html5" style="color: var(--accent-red);"></i> HTML5</li>
+                        <li><i class="fab fa-css3-alt" style="color: var(--accent-blue);"></i> CSS3</li>
+                        <li><i class="fas fa-database" style="color: var(--accent-purple);"></i> MySQL, PostgreSQL</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3><i class="fas fa-project-diagram"></i> Featured Projects</h3>
+            <div class="code-block">
+                <span style="color: var(--accent-purple);">const</span> 
+                <span style="color: var(--accent-blue);">projects</span> = [
+                <br>
+                &nbsp;&nbsp;{
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">name:</span> 
+                <span style="color: var(--accent-red);">"Inventory Control System"</span>,
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">tech:</span> 
+                <span style="color: var(--accent-red);">"Java + Swing"</span>,
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">description:</span> 
+                <span style="color: var(--accent-red);">"Complete CRUD system with reports"</span>
+                <br>
+                &nbsp;&nbsp;},
+                <br>
+                &nbsp;&nbsp;{
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">name:</span> 
+                <span style="color: var(--accent-red);">"Personal Portfolio"</span>,
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">tech:</span> 
+                <span style="color: var(--accent-red);">"HTML + CSS + JavaScript"</span>,
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">description:</span> 
+                <span style="color: var(--accent-red);">"Responsive portfolio website"</span>
+                <br>
+                &nbsp;&nbsp;},
+                <br>
+                &nbsp;&nbsp;{
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">name:</span> 
+                <span style="color: var(--accent-red);">"Python Chatbot"</span>,
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">tech:</span> 
+                <span style="color: var(--accent-red);">"Python + NLP"</span>,
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: var(--accent-green);">description:</span> 
+                <span style="color: var(--accent-red);">"AI-powered customer service bot"</span>
+                <br>
+                &nbsp;&nbsp;}
+                <br>
+                ];
+            </div>
+
+            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+            <div class="code-block">
+                <span style="color: var(--accent-purple);">const</span> 
+                <span style="color: var(--accent-blue);">education</span> = {
+                <br>
+                &nbsp;&nbsp;<span style="color: var(--accent-green);">degree:</span> 
+                <span style="color: var(--accent-red);">"Technical in Systems Development"</span>,
+                <br>
+                &nbsp;&nbsp;<span style="color: var(--accent-green);">institution:</span> 
+                <span style="color: var(--accent-red);">"SENAC"</span>,
+                <br>
+                &nbsp;&nbsp;<span style="color: var(--accent-green);">status:</span> 
+                <span style="color: var(--accent-green);">"In Progress"</span>
+                <br>
+                };
+            </div>
+
+            <h3><i class="fas fa-envelope"></i> Contact Info</h3>
+            <div class="contact-info-modern">
+                <p><i class="fas fa-envelope"></i> 
+                    <span style="color: var(--accent-blue);">Email:</span> 
+                    <a href="mailto:paulolisboaa7@gmail.com" style="color: var(--text-primary);">
+                        paulolisboaa7@gmail.com
+                    </a>
+                </p>
+                <p><i class="fab fa-linkedin"></i> 
+                    <span style="color: var(--accent-blue);">LinkedIn:</span> 
+                    <a href="https://linkedin.com/in/paulolisboa7" style="color: var(--text-primary);">
+                        linkedin.com/in/paulolisboa7
+                    </a>
+                </p>
+                <p><i class="fab fa-github"></i> 
+                    <span style="color: var(--accent-blue);">GitHub:</span> 
+                    <a href="https://github.com/paulolisboa7" style="color: var(--text-primary);">
+                        github.com/paulolisboa7
+                    </a>
+                </p>
+                <p><i class="fas fa-phone"></i> 
+                    <span style="color: var(--accent-blue);">Phone:</span> 
+                    <span style="color: var(--text-primary);">(98) 99186-9049</span>
+                </p>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="{% url 'blog-home' %}" class="btn-modern">
+                    <i class="fas fa-arrow-left"></i> Back to Blog
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
